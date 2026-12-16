@@ -4,6 +4,12 @@ A multithreaded HTTP/1.1 server written from scratch in C++17 — no frameworks,
 
 The interesting part of this project is not that it serves files. It's what happened when I load-tested it: **the thread pool I was proud of turned out to be irrelevant, and the two real bottlenecks were things I had never thought about.** This README is mostly about that.
 
+**Built by Abhinav Singh · MIT Bengaluru** · [Portfolio context ↗](https://abhinav-portfolio-drab.vercel.app/#archive)
+
+### Why this belongs in a portfolio
+
+This is a benchmark narrative, not a vanity throughput number. It starts with failures, identifies the system boundary that caused them, changes one variable at a time, and records what the next bottleneck became. The headline result is **3,084 → 42,558 req/s (13.8×)** with p99 latency dropping from **6,691ms to 15ms**.
+
 ---
 
 ## Performance
